@@ -89,6 +89,75 @@
   - 主导自然语言圈人能力建设，通过运行时注入租户业务元数据，将自然语言转换为通用 AND/OR 规则 DSL，再适配 CDP 与旧版 Audience 两套异构协议；支持缺失元数据识别、相对/绝对时间转换、规则预览及人工确认后一键回填。
   - 建设 ToB 工程化交付能力，支持 micro-app 微前端嵌入、多运营单位上下文、UPM 功能与数据权限、三语国际化、路由懒加载及请求缓存，并沉淀 Trace/Span 日志、Docker/Jenkins/Helm/Kubernetes 标准化部署配置。
 
-Chiefclouds期间还有一些很独立的项目， 全权负责开发， 包括
+Chiefclouds期间负责为联合利华开发若干独立功能应用， 包括
 
-1. ReportCrawler - 一款Chrome插件， 用于帮助客户抓取京东慧眼
+1. 3+1 KPI 填报与追踪系统｜全栈开发
+  技术栈： React、Ant Design、Koa2、Sequelize、MySQL、SheetJS
+
+  面向业务团队的 KPI 集中填报平台，支持多维筛选、目标及实际值在线维护、Excel 导入预览与导出、批量提交及变更查询。
+
+  - 基于字段配置动态生成分组表头及编辑状态，实现格式校验、差异标识、单行/批量提交与回退，并使用 React.memo、useMemo 和分段加载优化宽表格渲染。
+  - 实现 Excel 表头映射、业务数据匹配及字段级差异比对；后端按负责人分组限定数据范围，并为关键更新记录操作人、trackingId 及更新前后快照。
+
+2. ReportCrawler - 一款Chrome插件， 用于帮助客户抓取京东慧眼，阿里生意参谋 报表平台的数据， 简化人工操作， 批量实施API请求抓取数据整合下载。
+技术栈包括， chrome extension， nodeJS
+
+3. PowerBIReport 报表企微发布平台 - 一款容纳PowerBI报表的网站应用， 用来管理展示注册的多个报表， 对接企微员工系统以及消息系统， 管控权限， 使用企微图文消息的形式定时发送目标负责人。
+技术栈包括， Power BI Sdk， React， nodeJS
+
+
+接下来在工作经历中补充 2017年5月～7月 在 中兴通讯 的工作经历。 
+职位为： 高级前端开发工程师
+负责项目为 开发者社区文档云系统。
+为内部文档Blog系统， 支持文档编辑上传管理等等， 支持评论转发等等功能。
+技术栈为 Vue 构建项目基础框架 , DraftJS 作为 富文本编辑器支持， 亮点
+1. 为原本基于React的draftJS工具 构造了一个 兼容在 Vue环境中的组件容器， 并对外使用 vue 的options 交互方式。
+2. 当时成熟的数据状态管理只有 Redux 可选， 为 Vue 项目构造了一个 vue-redux 的关联工具。
+
+
+
+接下来在工作经历中补充 中腾信（2016.9 ~ 2017.5）的工作经历：
+担任前端开发负责人，
+负责前端架构设计，通用组件支持，以及Web端页面开发，使用技术栈包括react，redux, webpack。
+基于React Native开发兼容IOS和 Android 的APP。
+APP 名称为 钞市：中信集团推出的快捷贷款平台App 
+http://a.app.qq.com/o/simple.jsp?pkgname=com.shudu.chaoshi
+
+技术栈为 React Native， Redux
+
+亮点在于 
+封装基于Redux的通用数据层管理架构， 以及扩展开发入口， 标准化和上游API取数以及和下游页面组件数据属性获取的对接方式。
+并且基于通用数据层， 封装通用高阶组件， 为授权， 取数， 取状态等通用逻辑功能构造高阶组件， 让纯组件能够一键包装现成逻辑。
+是 Hooks时代之前， 最小化颗粒封装逻辑体的 稳定解决方案。
+直接优势就是 针对APP的开发， 可完全脱离逻辑依赖高效率开发不同的皮肤， 界面组织方式 等等。
+
+接下来更新在 新浪 的工作经历， 时间范围为 2015.6 ~ 2016.9。
+所在部门为 新浪新媒体， 职位为： 前端开发负责人
+项目内容为 UMS微博广告投放平台 http://www.weiboums.com/
+为在新浪微博投放广告的操作平台， 提供投放广告的 活动， 计划 等等任务制定， 开销预算， 以及效果统计， 发布量， 曝光量等等数据统计展示。
+技术栈： 
+Backbone 构建MVC骨架 
+Underscore 提供 template 支持。 Jquery，Lodash 等等周边工具用于 主动构建 当年没有 React，AngularJS 等工具的时代的 VM映射能力。
+Grunt 打包工具。
+
+
+
+接下来帮我在 工作经历的栏目增加 如下信息
+
+公司： 上海葡萄城信息技术有限公司
+时间： 2012.8 ~ 2015.6
+担任控件开发工程师，负责ComponentOne项目内各类控件的开发，包括各类 .net web组件以及前端js插件。
+主要负责数据可视化方向，如各类图表控件的开发及维护。
+技术栈包括：JQ系列(jquery,jquery-ui,jquery-mobile,WidgetFactory)，AngularJS，ES5，Bootstrap，Asp.net，MVC，Raphael.js
+负责项目包括
+
+Wijmo5： https://developer.mescius.com/wijmo
+技术栈： Javascript ES5 Angular1 TypeScript Raphael.js 
+
+ComponentOne wijmo3： https://developer.mescius.com/componentone
+技术栈： JQuery JQuery-ui JQuery-mobile JQuery-WidgetFactory SVG TypeScript Asp.net5-MVC6-HTMLHelper
+asp.net-WebControl
+
+
+
+注意需要帮我润色处理， 不要盲目复制。

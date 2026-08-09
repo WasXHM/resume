@@ -1,6 +1,6 @@
 export const profile = {
-  displayName: 'WasXHM',
-  initials: 'XH',
+  displayName: '王睆',
+  initials: 'WH',
   role: '资深应用端工程师 · 全栈开发',
   location: 'UTC+8',
   status: '开放技术交流',
@@ -8,7 +8,7 @@ export const profile = {
   eyebrow: 'PRODUCT ENGINEERING PORTFOLIO',
   headline: '构建面向真实业务闭环的应用端与全栈系统。',
   introduction:
-    '长期使用 React、Node.js 与 Kotlin 交付企业级应用，覆盖 AI 私信运营、多平台内容分发与 CDP 人群运营；同时持续维护 macOS 产品、浏览器工具与组件库等公开项目。',
+    '长期使用 React 与 Node.js 交付企业级应用，覆盖 CDP 人群运营、AI 私信运营与多平台内容分发 ； 同时持续维护浏览器工具与组件库等公开项目。',
   github: 'https://github.com/WasXHM',
   repository: 'https://github.com/WasXHM/resume',
   updatedAt: '2026.08',
@@ -31,8 +31,8 @@ export const facts = [
   },
   {
     label: '技术覆盖',
-    value: 'Web · Android',
-    note: '前端、服务端与自动化',
+    value: 'Web · 移动端',
+    note: '前端、服务端与 Vibecoding',
   },
   {
     label: '工作时区',
@@ -66,7 +66,7 @@ export const workExperiences = [
         period: null,
         role: '全栈开发',
         description:
-          '面向抖音私信运营场景的 AI 自动回复与销售线索管理平台，形成“消息接入—AI 回复—留资识别—CRM 推送—用户唤醒—效果分析”业务闭环，包含运营后台、租户管理后台及配套 Chrome 自动化工具。',
+          '面向抖音私信运营场景的 AI 自动回复与销售线索管理平台，形成"消息接入—AI 回复—留资识别—CRM 推送—用户唤醒—效果分析"业务闭环，包含运营后台、租户管理后台及配套 Chrome 自动化工具。',
         architecture: '模块化单体 API + 独立 Worker + PostgreSQL 持久化队列',
         stack: [
           'Node.js',
@@ -102,13 +102,13 @@ export const workExperiences = [
         subtitle: '多平台视频分发与任务结算系统',
         stage: '阶段项目',
         period: null,
-        role: '全栈开发（Android 核心）',
+        role: '全栈开发（Android 端为 Vibecoding 项目）',
         description:
-          '面向视频主、内容创作者和运营管理员的多平台视频分发系统，支持抖音、小红书、哔哩哔哩和微信视频号，打通“素材上传—活动配置—申请审核—账号授权—渠道发布—结果核验—积分结算”完整闭环。Android 负责真实平台授权与投稿，服务端负责业务规则、任务裁决和结算，React 后台负责运营管理与发布诊断。',
-        architecture: 'Android 执行端 + 模块化服务端 + React 运营后台',
+          '面向视频主、内容创作者和运营管理员的多平台视频分发系统，支持抖音、小红书、哔哩哔哩和微信视频号，打通"素材上传—活动配置—申请审核—账号授权—渠道发布—结果核验—积分结算"完整闭环。Android 端由 AI 辅助生成（Vibecoding），负责真实平台授权与投稿；服务端负责业务规则、任务裁决和结算；React 后台负责运营管理与发布诊断。',
+        architecture: 'Android 执行端（Vibecoding） + 模块化服务端 + React 运营后台',
         stack: [
-          'Kotlin',
-          'Jetpack Compose',
+          'Kotlin（Vibecoding）',
+          'Jetpack Compose（Vibecoding）',
           'Android WebView',
           'OkHttp',
           'Foreground Service',
@@ -123,12 +123,12 @@ export const workExperiences = [
           'FFmpeg',
         ],
         highlights: [
-          '设计“素材—不可变素材版本—发布活动—申请—渠道任务—发布记录—积分流水”领域模型；活动固定绑定素材版本及奖励快照，避免素材替换或奖励调整影响历史活动与执行任务。',
+          '设计"素材—不可变素材版本—发布活动—申请—渠道任务—发布记录—积分流水"领域模型；活动固定绑定素材版本及奖励快照，避免素材替换或奖励调整影响历史活动与执行任务。',
           '将 4 个平台的异构授权和投稿流程收敛为统一 Channel / Task / Result 契约，采用 WebView 与 Native / OkHttp 混合方案，实现二维码或 App Scheme 授权、AWS SigV4 / WBI 签名、视频分片上传、封面处理及真实平台结果核验。',
-          '使用 Foreground Service 与持久化 RunState 承载长耗时发布任务，支持通知栏进度、取消、有限重试、进程恢复和结果补同步；针对不可安全重放的最终写操作设计“结果未知—人工确认”机制，避免重复投稿。',
+          '使用 Foreground Service 与持久化 RunState 承载长耗时发布任务，支持通知栏进度、取消、有限重试、进程恢复和结果补同步；针对不可安全重放的最终写操作设计"结果未知—人工确认"机制，避免重复投稿。',
           '基于 Sequelize / PostgreSQL 事务、行锁、乐观锁和部分唯一索引处理活动名额竞争及同渠道任务冲突；成功结果在单事务内原子生成 PublishRecord、PointRecord 并增加积分，保证重复回调不重复结算。',
           '构建不可变素材版本与私有 OSS 媒体管线，采用 SHA-256 内容寻址、FFmpeg / FFprobe 元数据提取与兼容转码；实现本地 TTL 缓存、同对象并发下载合并、原子落盘和写后失效，保证版本可追溯与缓存一致性。',
-          '建立管理员、视频主、创作者三类身份及资源级 RBAC；对 B 站、视频号浏览器凭据使用 Android Keystore + AES-GCM 本地加密，服务端仅保存身份摘要，并通过字段级日志脱敏、审计记录及 traceId / runId 时间线提升安全性与故障定位效率。',
+          '建立管理员、视频主、创作者三类身份及资源级 RBAC；对 B 站、视频号浏览器凭据使用 Android Keystore + AES-GCM 本地加密（Vibecoding 辅助实现），服务端仅保存身份摘要，并通过字段级日志脱敏、审计记录及 traceId / runId 时间线提升安全性与故障定位效率。',
         ],
       },
       {
@@ -139,7 +139,7 @@ export const workExperiences = [
         period: null,
         role: '项目负责人 / 核心全栈开发',
         description:
-          '围绕用户属性、标签及行为元数据，提供可视化圈选、实时/离线人群计算、人群洞察、拆分下载、审批分发和 SLA 监控，并引入自然语言生成人群规则能力。整体链路覆盖“业务元数据—规则圈选—DSL 转换—异步计算—洞察交付—审批分发—SLA 追踪”。',
+          '围绕用户属性、标签及行为元数据，提供可视化圈选、实时/离线人群计算、人群洞察、拆分下载、审批分发和 SLA 监控，并引入自然语言生成人群规则能力。整体链路覆盖"业务元数据—规则圈选—DSL 转换—异步计算—洞察交付—审批分发—SLA 追踪"。',
         architecture: '模块化 Koa 单体 + 独立后台 Worker + 外部计算服务',
         scale: '5 个工程 · 31 个后端领域模块 · 531 条路由 · 70+ 数据模型 · 14 类规则编辑器 · 17 类分发实现 · 6 类存储适配 · 三语国际化',
         stack: [
@@ -161,7 +161,7 @@ export const workExperiences = [
         ],
         highlights: [
           '主导主站前端、核心 Web API、AI 管理端、AI API 和双运行时 SDK 等 5 个工程建设，覆盖人群创建、计算、洞察、拆分、下载、分发、审批和监控等 31 个领域模块。',
-          '设计元数据驱动的人群规则 DSL 与可视化编辑器，以“外层 OR、组内 AND”统一包含、排除及嵌套条件，沉淀 14 类规则编辑器，支持属性/标签、行为统计、行为时序、已有群体交并差和关联对象等复杂圈选场景。',
+          '设计元数据驱动的人群规则 DSL 与可视化编辑器，以"外层 OR、组内 AND"统一包含、排除及嵌套条件，沉淀 14 类规则编辑器，支持属性/标签、行为统计、行为时序、已有群体交并差和关联对象等复杂圈选场景。',
           '构建基于 MySQL 任务表的异步计算与状态跟踪机制，统一管理周期调度、立即执行、暂停、重试、结果版本和执行轨迹；实现元数据依赖健康检查及任务失败补偿，增强长任务链路的可追踪性与可恢复性。',
           '抽象人群分发模板和渠道策略层，沉淀版本防重、失败重试、文件 Hash / 大小校验及步骤日志等通用能力，扩展 17 类分发实现，并统一适配 S3、Azure Blob、OSS、OBS、COS 和 HDFS 等存储环境。',
           '主导自然语言圈人能力建设，通过运行时注入租户业务元数据，将自然语言转换为通用 AND / OR 规则 DSL，再适配 CDP 与旧版 Audience 两套异构协议；支持缺失元数据识别、相对/绝对时间转换、规则预览及人工确认后一键回填。',
@@ -310,6 +310,61 @@ export const workExperiences = [
       },
     ],
   },
+  {
+    company: '上海葡萄城信息技术有限公司',
+    brand: 'GrapeCity',
+    website: 'https://www.grapecity.com.cn/',
+    position: '控件开发工程师',
+    period: '2012.08—2015.06',
+    status: '任职经历',
+    summary:
+      '负责 ComponentOne 控件套件中 Web 端控件与前端 JS 插件的开发，主攻数据可视化方向，主导多种图表控件的设计、实现与持续迭代，技术栈横跨 .NET 服务端组件与前端 JS 生态。',
+    projects: [
+      {
+        id: 'wijmo5',
+        name: 'Wijmo 5',
+        subtitle: '新一代 JavaScript 企业级控件库',
+        stage: '核心产品',
+        role: '控件开发',
+        description:
+          '基于纯 JavaScript 与 HTML5 构建的新一代企业级控件库，覆盖图表、网格、输入等核心场景，以无第三方依赖的原生实现替代旧版 jQuery 体系。',
+        architecture: '纯 JavaScript 控件核心 + AngularJS 指令封装 + Raphael.js / SVG 图表渲染',
+        stack: ['JavaScript ES5', 'AngularJS', 'TypeScript', 'Raphael.js', 'SVG'],
+        highlights: [
+          '参与控件库从 jQuery 体系向纯 JavaScript 架构的迁移，以无第三方依赖的方式实现核心控件，降低宿主项目的框架耦合度。',
+          '基于 Raphael.js 与 SVG 开发多种图表控件，覆盖折线图、柱状图、饼图等常用类型，支持数据动态更新与交互动效。',
+          '封装 AngularJS 指令适配层，使 Wijmo 控件以声明式指令形式在 Angular 应用中直接使用，对齐 Angular 开发者的组件消费习惯。',
+          '编写控件 API 文档与交互示例，为外部开发者提供一致的使用入口与参考实现。',
+        ],
+      },
+      {
+        id: 'componentone-wijmo3',
+        name: 'ComponentOne Wijmo 3',
+        subtitle: 'ASP.NET 企业级控件套件',
+        stage: '核心产品',
+        role: '控件开发',
+        description:
+          '面向 ASP.NET Web Forms 与 MVC 的企业级控件套件，以 jQuery 体系驱动前端交互并封装服务端控件，为 .NET 技术栈提供开箱即用的 UI 组件方案。',
+        architecture: 'jQuery Widget Factory 前端控件 + ASP.NET WebControl / MVC HTML Helper 服务端封装',
+        stack: [
+          'jQuery',
+          'jQuery UI',
+          'jQuery Mobile',
+          'Widget Factory',
+          'SVG',
+          'TypeScript',
+          'ASP.NET MVC',
+          'ASP.NET Web Forms',
+        ],
+        highlights: [
+          '基于 jQuery Widget Factory 构建可复用的前端控件组件，遵循 jQuery UI 插件规范，统一控件生命周期、事件体系与选项管理。',
+          '开发图表类控件，利用 SVG 实现数据可视化渲染，兼顾 IE 等旧版浏览器的兼容性要求。',
+          '为控件封装 ASP.NET WebControl 与 MVC HTML Helper 服务端适配层，使 .NET 开发者可通过服务端标签和强类型 API 配置前端控件行为。',
+          '适配 jQuery Mobile 场景下的控件交互，确保移动端 WebView 中保持可用性与一致的视觉表现。',
+        ],
+      },
+    ],
+  },
 ]
 
 export const projects = [
@@ -329,9 +384,9 @@ export const projects = [
     type: 'NATIVE PRODUCT',
     year: '2026',
     description:
-      '处于 MVP 阶段的 macOS 桌面数字宠物。用 SwiftUI、AppKit 与 SpriteKit 组合桌面交互，并配套 Fastify 图像生成服务与可离线运行的本地回退体验。',
-    contribution: '项目覆盖：原生交互 · 动画系统 · 服务集成',
-    stack: ['Swift', 'SwiftUI', 'SpriteKit', 'TypeScript', 'Fastify'],
+      '处于 MVP 阶段的 macOS 桌面数字宠物，Swift 原生编码由 AI 辅助生成（Vibecoding）。用 SwiftUI、AppKit 与 SpriteKit 组合桌面交互，并配套 Fastify 图像生成服务与可离线运行的本地回退体验。',
+    contribution: '项目覆盖：原生交互 · 动画系统 · 服务集成 · Vibecoding',
+    stack: ['Swift（Vibecoding）', 'SwiftUI（Vibecoding）', 'SpriteKit', 'TypeScript', 'Fastify'],
     href: 'https://github.com/WasXHM/Momo',
   },
   {
@@ -364,10 +419,10 @@ export const capabilities = [
     skills: ['React 17 / 19', 'JavaScript', 'Ant Design', 'ECharts', 'Webpack'],
   },
   {
-    title: 'Android 与平台集成',
+    title: '移动端与 Vibecoding',
     description:
-      '围绕真实平台授权与长耗时投稿链路，处理 WebView / Native 协作、进程恢复、安全存储和不可重放操作。',
-    skills: ['Kotlin', 'Jetpack Compose', 'Android WebView', 'OkHttp', 'Keystore'],
+      '具备 AI 辅助编码（Vibecoding）驱动 Android / iOS / macOS 原生项目交付的实践经验，围绕真实平台授权、长耗时链路的 WebView / Native 协作、进程恢复与安全存储，快速产出可运行的移动端产品。',
+    skills: ['Kotlin（Vibecoding）', 'Jetpack Compose（Vibecoding）', 'Swift / SwiftUI（Vibecoding）', 'React Native', 'Android WebView', 'OkHttp', 'Keystore'],
   },
   {
     title: '服务端与数据',
