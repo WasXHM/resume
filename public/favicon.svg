@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="WasXHM">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
   <rect width="64" height="64" fill="#ffffff"/>
   <rect x="5.5" y="5.5" width="53" height="53" rx="2.5" fill="none" stroke="#333333"/>
   <path d="M17 20l7 24 8-18 8 18 7-24" fill="none" stroke="#255fc9" stroke-width="4" stroke-linecap="square" stroke-linejoin="miter"/>
