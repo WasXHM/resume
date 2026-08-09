@@ -319,7 +319,7 @@ function ExperienceSection() {
         eyebrow="PROFESSIONAL EXPERIENCE / 02"
         headingId="experience-title"
         title="工作经历"
-        description="任职经历按就职时间由近及远排列；同一公司内优先呈现近期与持续负责的核心平台，并补充代表性客户交付。所有技术描述均以实际职责和架构边界为依据。"
+        description="记录我服务过的公司与负责的项目"
         action={
           <button
             className="text-link experience-expand-all"
@@ -513,7 +513,7 @@ function ProjectsSection() {
         eyebrow="SELECTED WORK / 03"
         headingId="projects-title"
         title="公开项目记录"
-        description="以下项目均附公开仓库，项目说明以其中的代码与文档为依据，重点呈现问题、边界与工程质量。"
+        description="一些放在 GitHub 上的小项目，记录我业余时间在玩什么。"
         action={
           <a className="text-link" href={`${profile.github}?tab=repositories`} target="_blank" rel="noreferrer">
             全部仓库
@@ -582,7 +582,7 @@ function CapabilitiesSection() {
         eyebrow="CAPABILITY MAP / 04"
         headingId="capabilities-title"
         title="能力边界"
-        description="跨端不意味着堆叠名词。这里把工作经历与公开项目中实际使用过的能力，按它们解决的问题重新组织。"
+        description="技术栈适用范围归类"
       />
 
       <div className="capability-layout">
@@ -630,7 +630,7 @@ function ApproachSection() {
         eyebrow="WORKING METHOD / 05"
         headingId="approach-title"
         title="工作方法"
-        description="把模糊任务变成可交付结果，需要连续完成判断、结构、实现与验证，而不是只完成其中一段。"
+        description="总结实现任务交付的方法， 完成判断、结构、实现与验证。"
       />
 
       <div className="approach-layout">
@@ -698,9 +698,9 @@ function ContactSection() {
     <section className="contact-section section-reveal" id="contact" aria-labelledby="contact-title">
       <div className="contact-copy">
         <p className="eyebrow">CONTACT / 06</p>
-        <h2 id="contact-title">从一个具体问题开始交流。</h2>
+        <h2 id="contact-title">我在这里。</h2>
         <p>
-          如果你正在寻找能够同时理解产品语境与工程约束的开发者，欢迎先从公开项目了解我的工作方式。
+          欢迎交流。
         </p>
       </div>
       <div className="contact-actions">

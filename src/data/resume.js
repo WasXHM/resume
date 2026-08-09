@@ -6,9 +6,9 @@ export const profile = {
   status: '开放技术交流',
   statusEn: 'OPEN TO CONVERSATION',
   eyebrow: 'PRODUCT ENGINEERING PORTFOLIO',
-  headline: '构建面向真实业务闭环的应用端与全栈系统。',
+  headline: '你好，我是王睆，一名热爱代码的应用端工程师。',
   introduction:
-    '长期使用 React 与 Node.js 交付企业级应用，覆盖 CDP 人群运营、AI 私信运营与多平台内容分发 ； 同时持续维护浏览器工具与组件库等公开项目。',
+    '从 2012 年开始写代码，一路从前端控件做到企业级全栈应用。我喜欢把复杂的业务问题拆解清楚，再用合适的工具把它做出来——无论是 React、Node.js，还是最近在尝试的移动端 Vibecoding。这里记录了我做过的事、踩过的坑，以及正在维护的小项目。',
   github: 'https://github.com/WasXHM',
   repository: 'https://github.com/WasXHM/resume',
   updatedAt: '2026.08',
