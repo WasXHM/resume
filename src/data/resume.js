@@ -369,6 +369,17 @@ export const workExperiences = [
 
 export const projects = [
   {
+    name: 'Think Stack',
+    type: 'MY KNOWLEDGE STATION',
+    year: '2025—2026',
+    description:
+      '个人技术思考工作台， 留下话题记录， 保存外部参考， 让理解和思维继续生长',
+    contribution: '^.^ 哇啦哇啦哇啦 ^.^',
+    stack: ['React', 'JavaScript', 'Next.js'],
+    href: 'https://github.com/WasXHM/think-stack',
+    demoHref: 'http://101.37.105.190/think-stack',
+  },
+  {
     name: 'XHM UI',
     type: 'UI COMPONENT LIBRARY',
     year: '2024—2026',

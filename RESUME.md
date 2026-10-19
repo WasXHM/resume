@@ -11,10 +11,21 @@
 | 项目 | 内容 |
 |------|------|
 | **姓名** | 王睆 |
+| **学历** | 本科 |
+| **院校** | 西安电子科技大学 - 计算机学院 |
 | **方向** | 资深应用端工程师 · 全栈开发 |
 | **GitHub** | [@WasXHM](https://github.com/WasXHM) |
 | **技术覆盖** | Web · 移动端 · 服务端 · Vibecoding |
 | **核心关注** | 清晰度、可靠性、可维护性 |
+
+---
+
+## 核心能力
+
+- **应用前端** — React 17 / 19 · Angular · Vue · ECharts · Webpack · React Native · Backbone
+- **服务端与数据** — Node.js · Koa 2 · Sequelize · PostgreSQL / MySQL · Socket.IO
+- **可靠性与交付** — PostgreSQL Queue · PM2 · Docker · Nginx · CI / CD
+- **移动端与 Vibecoding** — Kotlin · Jetpack Compose · Swift / SwiftUI · React Native
 
 ---
 
@@ -93,15 +104,6 @@ Chrome 浏览器插件，实时拦截并归档网络请求数据，适用于调�
 
 ### [Resume Workspace](https://github.com/WasXHM/resume)
 本在线简历的工程源码，React + Vite 构建，GitHub Pages 自动部署。
-
----
-
-## 核心能力
-
-- **应用前端** — React 17 / 19 · Ant Design · ECharts · Webpack
-- **移动端与 Vibecoding** — Kotlin · Jetpack Compose · Swift / SwiftUI · React Native
-- **服务端与数据** — Node.js · Koa 2 · Sequelize · PostgreSQL / MySQL · Socket.IO
-- **可靠性与交付** — PostgreSQL Queue · PM2 · Docker · Nginx · CI / CD
 
 ---
 
