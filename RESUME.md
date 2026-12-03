@@ -1,8 +1,8 @@
 # 王睆 · 个人简历
 
-> **[查看完整在线档案 →](https://wasxhm.github.io/resume/)**
->
-> 以下为精简摘要，详细项目介绍、技术架构、工作亮点请访问线上版。
+> **[在线档案 → https://wasxhm.github.io/resume/](https://wasxhm.github.io/resume/)**      
+> 手机号： 18221309578           
+> 邮箱： wasxhm@gmail.com
 
 ---
 
@@ -12,7 +12,7 @@
 |------|------|
 | **姓名** | 王睆 |
 | **学历** | 本科 |
-| **院校** | 西安电子科技大学 - 计算机学院 |
+| **院校** | 西安电子科技大学 - 计算机学院   2008.08 ~ 2012.08 |
 | **方向** | 资深应用端工程师 · 全栈开发 |
 | **GitHub** | [@WasXHM](https://github.com/WasXHM) |
 | **技术覆盖** | Web · 移动端 · 服务端 · Vibecoding |
@@ -21,7 +21,7 @@
 ---
 
 ## 核心能力
-
+- **AI** — LLM · MCP · SKILL · Agent · Vibecoding
 - **应用前端** — React 17 / 19 · Angular · Vue · ECharts · Webpack · React Native · Backbone
 - **服务端与数据** — Node.js · Koa 2 · Sequelize · PostgreSQL / MySQL · Socket.IO
 - **可靠性与交付** — PostgreSQL Queue · PM2 · Docker · Nginx · CI / CD
@@ -109,8 +109,7 @@ Chrome 浏览器插件，实时拦截并归档网络请求数据，适用于调�
 
 > ### 📋 了解更多
 >
-> 以上仅为精简摘要，完整版包含每个项目的**业务背景、架构设计、技术栈详情及具体工程亮点**。
 >
-> **→ [访问完整在线档案 wasxhm.github.io/resume](https://wasxhm.github.io/resume/)**
+> **→ [在线档案 wasxhm.github.io/resume](https://wasxhm.github.io/resume/)**
 >
 > 更新日期：2026.08 · [工程源码](https://github.com/WasXHM/resume)
