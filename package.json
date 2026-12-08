@@ -7,7 +7,10 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "check": "vite build"
+    "check": "vite build",
+    "analytics:start": "node --env-file-if-exists=server/.env server/index.mjs",
+    "analytics:pmstart": "pm2 start ecosystem.config.cjs",
+    "analytics:test": "node --test server/*.test.mjs src/analytics.test.mjs"
   },
   "dependencies": {
     "docx": "^9.7.1",
