@@ -1,4 +1,5 @@
 export async function trackVisit(endpoint, browser = globalThis) {
+  console.log('TrackVisit:', endpoint);
   if (!endpoint) return
 
   try {
